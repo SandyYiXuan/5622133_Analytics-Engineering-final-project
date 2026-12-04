@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Generated library data is not shared (assignment rule)
+library_data_*/
+*.duckdb
