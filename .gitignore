@@ -225,3 +225,7 @@ __marimo__/
 # Generated library data is not shared (assignment rule)
 library_data_*/
 *.duckdb
+
+# Generated library data is not shared (assignment rule)
+library_data_*/
+*.duckdb
